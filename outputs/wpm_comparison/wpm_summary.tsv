@@ -1,0 +1,32 @@
+artist	album	wpm
+radiohead	pablo_honey	35.46
+radiohead	kid_a	22.07
+radiohead	amnesiac	30.58
+radiohead	ok_computer	33.35
+radiohead	the_bends	39.03
+radiohead	the_king_of_limbs	28.00
+radiohead	a_moon_shaped_pool	30.47
+radiohead	in_rainbows	31.37
+radiohead	hail_to_the_thief	39.20
+taylor_swift	debut	55.90
+taylor_swift	evermore	86.70
+taylor_swift	lover	108.79
+taylor_swift	midnights	97.53
+taylor_swift	folklore	69.83
+taylor_swift	fearless	84.67
+taylor_swift	1989	122.77
+taylor_swift	red	84.67
+taylor_swift	tloas	109.84
+taylor_swift	reputation	127.55
+taylor_swift	ttpd	87.73
+taylor_swift	speak_now	83.12
+bon_iver	for_emma	30.40
+bon_iver	i,i	55.20
+bon_iver	sable_fable	57.49
+bon_iver	bon_iver	36.42
+bon_iver	22_a_million	50.75
+
+artist	total_wpm
+radiohead	32.35
+taylor_swift	92.24
+bon_iver	46.20
